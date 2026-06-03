@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Craigslist 2.0</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="mobile-header">
+        <button class="hamburger-btn" id="mobileMenuBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="logo" style="margin-bottom: 0; font-size: 1.2rem">
+          About Us
+        </div>
+        <div class="user-icon">
+          <i class="fa-regular fa-user"></i>
+        </div>
+      </header>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="logo">
+          <a
+            href="index.html"
+            style="display: flex; gap: 0.5rem; align-items: center"
+          >
+            <i class="fa-solid fa-layer-group"></i>
+            Craigslist <span>2.0</span>
+          </a>
+        </div>
+
+        <nav class="nav-section">
+          <h3>Marketplace</h3>
+          <ul class="nav-links">
+            <li>
+              <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            </li>
+            <li>
+              <a href="about.html" class="active"
+                ><i class="fa-solid fa-circle-info"></i> About</a
+              >
+            </li>
+            <li>
+              <a href="forsale.html"
+                ><i class="fa-solid fa-tag"></i> For Sale</a
+              >
+            </li>
+            <li>
+              <a href="jobs.html"><i class="fa-solid fa-briefcase"></i> Jobs</a>
+            </li>
+            <li>
+              <a href="service.html"
+                ><i class="fa-solid fa-wrench"></i> Services</a
+              >
+            </li>
+            <li>
+              <a href="contact.html"
+                ><i class="fa-solid fa-envelope"></i> Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="nav-section">
+          <h3>Community</h3>
+          <ul class="nav-links">
+            <li>
+              <a href="community.html"
+                ><i class="fa-solid fa-users"></i> Local Events</a
+              >
+            </li>
+            <li>
+              <a href="resume.html"
+                ><i class="fa-solid fa-file-invoice"></i> Resumes</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="theme-toggle">
+            <span>Dark Mode</span>
+            <label class="switch">
+              <input type="checkbox" id="darkToggle" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <nav class="nav-links">
+            <a href="#"><i class="fa-regular fa-user"></i> My Account</a>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-header">
+          <div class="search-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              placeholder="Search for housing, jobs, items..."
+            />
+          </div>
+
+          <div class="header-actions">
+            <button class="action-btn">
+              <i class="fa-regular fa-heart"></i> Saved
+            </button>
+            <a href="post-ad.html"
+              ><button class="action-btn primary">
+                <i class="fa-solid fa-plus"></i> Post Ad
+              </button></a
+            >
+          </div>
+        </header>
+
+        <section class="page-hero">
+          <h1>About Us</h1>
+          <p>
+            Craigslist 2.0 is built to help the Accra community buy, sell, and
+            connect with trusted local services. Our mission is to make local
+            commerce easier, safer, and more modern.
+          </p>
+        </section>
+
+        <section id="our-story">
+          <h2 class="section-title">Our Story</h2>
+          <div class="listings-grid">
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">History</h3>
+                <p class="card-desc">
+                  Founded to modernize the local classifieds experience,
+                  Craigslist 2.0 brings community-driven listings to Accra with
+                  a clean, easy-to-use platform.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Mission</h3>
+                <p class="card-desc">
+                  We aim to connect neighbors, businesses, and creators with a
+                  safe marketplace built for discovery, trust, and convenience.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Vision</h3>
+                <p class="card-desc">
+                  To become the go-to local hub for everything from homes and
+                  jobs to services and community events across Ghana.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Who We Are</h2>
+          <div class="listings-grid">
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Local Marketplace</h3>
+                <p class="card-desc">
+                  We create a modern marketplace where local buyers and sellers
+                  can trade with confidence.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Community Focused</h3>
+                <p class="card-desc">
+                  Our platform supports local events, services, and small
+                  businesses throughout the region.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Customer Commitment</h3>
+                <p class="card-desc">
+                  We keep our experience simple, reliable, and responsive to our
+                  users’ needs.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Why Choose Us</h2>
+          <div class="listings-grid">
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Professional Service</h3>
+                <p class="card-desc">
+                  Trusted listings and a polished platform designed for modern
+                  users.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Experienced Team</h3>
+                <p class="card-desc">
+                  Our team builds locally relevant features with real
+                  marketplace experience.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Trusted Solutions</h3>
+                <p class="card-desc">
+                  We prioritize safe interactions, verified posts, and
+                  trustworthy community use.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-content">
+                <h3 class="card-title">Customer Support</h3>
+                <p class="card-desc">
+                  A local support focus helps users get answers quickly.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Meet the Team</h2>
+          <div class="listings-grid">
+            <article class="card">
+              <div class="card-img-wrapper">
+                <img
+                  src="https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/30d6/live/960b28f0-8cad-11f0-b391-6936825093bd.jpg"
+                  alt="Amina"
+                />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Amina</h3>
+                <p class="card-location">Community Lead</p>
+                <p class="card-desc">
+                  Guides local outreach and ensures the platform meets community
+                  needs.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper">
+                <img
+                  src="https://img.magnific.com/free-photo/young-african-american-man-casual-t-shirt_273609-11890.jpg?semt=ais_hybrid&w=740&q=80"
+                  alt="Kwame"
+                />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Kwame</h3>
+                <p class="card-location">Product Manager</p>
+                <p class="card-desc">
+                  Oversees the product experience and delivers features that
+                  empower users.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper">
+                <img
+                  src="https://thumbs.dreamstime.com/b/confident-black-business-man-stylish-suit-standing-folded-arms-rooftop-n-office-block-looking-camera-69650703.jpg?w=768"
+                  alt="Nana"
+                />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Nana</h3>
+                <p class="card-location">Customer Support</p>
+                <p class="card-desc">
+                  Helps users solve issues and makes sure every message is
+                  answered.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <h2 class="form-title">Ready to get started?</h2>
+          <p>
+            Whether you want to sell, find services, or explore local listings,
+            Craigslist 2.0 is here to help.
+          </p>
+          <div
+            class="form-actions"
+            style="justify-content: flex-start; gap: 1rem"
+          >
+            <a href="contact.html"
+              ><button class="action-btn primary">Contact Us</button></a
+            >
+            <a href="#our-story"
+              ><button class="action-btn">Learn More</button></a
+            >
+            <a href="post-ad.html"
+              ><button class="action-btn primary">Get Started</button></a
+            >
+          </div>
+        </section>
+
+        <footer class="main-footer">
+          <a href="about.html" class="footer-link">About</a>
+          <a href="#" class="footer-link">Help & FAQ</a>
+          <a href="#" class="footer-link">Safety Tips</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <span style="color: var(--success-color); font-weight: 600"
+            ><i class="fa-solid fa-shield-halved"></i> Verified Platform</span
+          >
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      const menuBtn = document.getElementById("mobileMenuBtn");
+      const sidebar = document.getElementById("sidebar");
+      if (menuBtn && sidebar) {
+        menuBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          sidebar.classList.toggle("active");
+        });
+        document.addEventListener("click", (e) => {
+          if (window.innerWidth <= 992) {
+            if (!sidebar.contains(e.target) && !menuBtn.contains(e.target)) {
+              sidebar.classList.remove("active");
+            }
+          }
+        });
+      }
+      const darkToggle = document.getElementById("darkToggle");
+      if (darkToggle) {
+        darkToggle.addEventListener("change", () => {
+          if (darkToggle.checked) {
+            document.body.setAttribute("data-theme", "dark");
+          } else {
+            document.body.removeAttribute("data-theme");
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
